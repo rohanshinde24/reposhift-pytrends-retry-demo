@@ -1,3 +1,4 @@
 requests>=2.0
 pandas>=0.25
 lxml
+urllib3>=1.26.7,<3
